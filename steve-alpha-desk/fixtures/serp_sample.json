@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "organic": [
+    {
+      "title": "Kamino Finance lending APY update",
+      "link": "https://example.com/kamino-apy",
+      "source": "example.com",
+      "snippet": "Supply rates on major Solana markets moved this week as deposits rebalanced."
+    },
+    {
+      "title": "Protocol postmortem published after oracle failure",
+      "link": "https://example.com/postmortem",
+      "source": "example.com",
+      "snippet": "The team released a postmortem describing an oracle failure and the mitigation."
+    },
+    {
+      "title": "Orca concentrated liquidity pools see inflows",
+      "link": "https://example.com/orca",
+      "source": "example.com",
+      "snippet": "Liquidity providers added depth to several pairs."
+    }
+  ]
+}

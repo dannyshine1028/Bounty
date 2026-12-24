@@ -1,0 +1,12 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# runtime output: briefings, media and the evidence ledger are generated
+# by `python run.py cycle` on the operator's own account, not source.
+out/
+evidence/
